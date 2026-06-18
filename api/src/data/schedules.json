@@ -1,0 +1,54 @@
+[
+  {
+    "id": "s1",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-06-18",
+    "timeSlot": { "start": "11:00", "end": "13:00" },
+    "status": "scheduled",
+    "estimatedRevenue": 2500,
+    "weather": "sunny",
+    "createdAt": "2026-06-15T10:00:00Z"
+  },
+  {
+    "id": "s2",
+    "vehicleId": "v2",
+    "locationId": "l3",
+    "date": "2026-06-18",
+    "timeSlot": { "start": "11:00", "end": "14:00" },
+    "status": "scheduled",
+    "estimatedRevenue": 1800,
+    "weather": "sunny",
+    "createdAt": "2026-06-16T14:30:00Z"
+  },
+  {
+    "id": "s3",
+    "vehicleId": "v1",
+    "locationId": "l2",
+    "date": "2026-06-19",
+    "timeSlot": { "start": "11:30", "end": "13:30" },
+    "status": "scheduled",
+    "estimatedRevenue": 2200,
+    "createdAt": "2026-06-16T09:00:00Z"
+  },
+  {
+    "id": "s4",
+    "vehicleId": "v2",
+    "locationId": "l5",
+    "date": "2026-06-19",
+    "timeSlot": { "start": "12:00", "end": "14:00" },
+    "status": "scheduled",
+    "estimatedRevenue": 2000,
+    "createdAt": "2026-06-16T10:15:00Z"
+  },
+  {
+    "id": "s5",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-06-20",
+    "timeSlot": { "start": "11:00", "end": "13:00" },
+    "status": "scheduled",
+    "estimatedRevenue": 2500,
+    "createdAt": "2026-06-16T11:00:00Z"
+  }
+]

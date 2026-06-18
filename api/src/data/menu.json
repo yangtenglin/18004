@@ -1,0 +1,74 @@
+[
+  {
+    "id": "m1",
+    "name": "香辣炸鸡套餐",
+    "category": "主食",
+    "price": 35,
+    "cost": 15,
+    "ingredients": ["鸡肉", "面粉", "辣椒粉", "食用油", "米饭"],
+    "estimatedSales": { "l1": 50, "l2": 45, "l3": 40, "l4": 35, "l5": 30 }
+  },
+  {
+    "id": "m2",
+    "name": "烤冷面",
+    "category": "小吃",
+    "price": 15,
+    "cost": 6,
+    "ingredients": ["冷面", "鸡蛋", "香菜", "酱料"],
+    "estimatedSales": { "l1": 60, "l2": 55, "l3": 50, "l4": 70, "l5": 40 }
+  },
+  {
+    "id": "m3",
+    "name": "手抓饼",
+    "category": "小吃",
+    "price": 12,
+    "cost": 4,
+    "ingredients": ["面饼", "鸡蛋", "生菜", "酱料"],
+    "estimatedSales": { "l1": 40, "l2": 50, "l3": 35, "l4": 60, "l5": 25 }
+  },
+  {
+    "id": "m4",
+    "name": "鲜榨橙汁",
+    "category": "饮品",
+    "price": 18,
+    "cost": 7,
+    "ingredients": ["橙子", "冰块", "糖"],
+    "estimatedSales": { "l1": 45, "l2": 35, "l3": 50, "l4": 30, "l5": 60 }
+  },
+  {
+    "id": "m5",
+    "name": "珍珠奶茶",
+    "category": "饮品",
+    "price": 20,
+    "cost": 8,
+    "ingredients": ["奶茶粉", "珍珠", "糖", "水"],
+    "estimatedSales": { "l1": 55, "l2": 40, "l3": 60, "l4": 45, "l5": 70 }
+  },
+  {
+    "id": "m6",
+    "name": "肉夹馍",
+    "category": "主食",
+    "price": 18,
+    "cost": 7,
+    "ingredients": ["面饼", "猪肉", "青椒", "酱料"],
+    "estimatedSales": { "l1": 35, "l2": 45, "l3": 30, "l4": 50, "l5": 20 }
+  },
+  {
+    "id": "m7",
+    "name": "凉皮",
+    "category": "主食",
+    "price": 15,
+    "cost": 5,
+    "ingredients": ["凉皮", "黄瓜", "芝麻酱", "辣椒油"],
+    "estimatedSales": { "l1": 30, "l2": 35, "l3": 25, "l4": 40, "l5": 20 }
+  },
+  {
+    "id": "m8",
+    "name": "烤串套餐",
+    "category": "小吃",
+    "price": 25,
+    "cost": 10,
+    "ingredients": ["羊肉", "孜然", "辣椒粉", "签子"],
+    "estimatedSales": { "l1": 25, "l2": 30, "l3": 35, "l4": 20, "l5": 45 }
+  }
+]

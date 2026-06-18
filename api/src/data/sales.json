@@ -1,0 +1,206 @@
+[
+  {
+    "id": "sale1",
+    "scheduleId": "hist1",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-05-21",
+    "items": [
+      { "menuItemId": "m1", "quantity": 48 },
+      { "menuItemId": "m2", "quantity": 55 },
+      { "menuItemId": "m4", "quantity": 42 }
+    ],
+    "totalRevenue": 3345,
+    "totalAmount": 3345,
+    "itemsSold": 145,
+    "weather": "sunny",
+    "rating": 4.7
+  },
+  {
+    "id": "sale2",
+    "scheduleId": "hist2",
+    "vehicleId": "v1",
+    "locationId": "l2",
+    "date": "2026-05-22",
+    "items": [
+      { "menuItemId": "m1", "quantity": 43 },
+      { "menuItemId": "m3", "quantity": 48 },
+      { "menuItemId": "m5", "quantity": 38 }
+    ],
+    "totalRevenue": 2831,
+    "totalAmount": 2831,
+    "itemsSold": 129,
+    "weather": "cloudy",
+    "rating": 4.5
+  },
+  {
+    "id": "sale3",
+    "scheduleId": "hist3",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-05-23",
+    "items": [
+      { "menuItemId": "m1", "quantity": 52 },
+      { "menuItemId": "m2", "quantity": 62 },
+      { "menuItemId": "m4", "quantity": 47 }
+    ],
+    "totalRevenue": 3604,
+    "totalAmount": 3604,
+    "itemsSold": 161,
+    "weather": "sunny",
+    "rating": 4.8
+  },
+  {
+    "id": "sale4",
+    "scheduleId": "hist4",
+    "vehicleId": "v2",
+    "locationId": "l3",
+    "date": "2026-05-21",
+    "items": [
+      { "menuItemId": "m4", "quantity": 52 },
+      { "menuItemId": "m5", "quantity": 58 },
+      { "menuItemId": "m8", "quantity": 32 }
+    ],
+    "totalRevenue": 2912,
+    "totalAmount": 2912,
+    "itemsSold": 142,
+    "weather": "sunny",
+    "rating": 4.6
+  },
+  {
+    "id": "sale5",
+    "scheduleId": "hist5",
+    "vehicleId": "v2",
+    "locationId": "l5",
+    "date": "2026-05-22",
+    "items": [
+      { "menuItemId": "m4", "quantity": 62 },
+      { "menuItemId": "m5", "quantity": 72 },
+      { "menuItemId": "m8", "quantity": 45 }
+    ],
+    "totalRevenue": 3661,
+    "totalAmount": 3661,
+    "itemsSold": 179,
+    "weather": "sunny",
+    "rating": 4.9
+  },
+  {
+    "id": "sale6",
+    "scheduleId": "hist6",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-05-28",
+    "items": [
+      { "menuItemId": "m1", "quantity": 46 },
+      { "menuItemId": "m2", "quantity": 58 },
+      { "menuItemId": "m4", "quantity": 44 }
+    ],
+    "totalRevenue": 3278,
+    "totalAmount": 3278,
+    "itemsSold": 148,
+    "weather": "cloudy",
+    "rating": 4.6
+  },
+  {
+    "id": "sale7",
+    "scheduleId": "hist7",
+    "vehicleId": "v1",
+    "locationId": "l2",
+    "date": "2026-05-29",
+    "items": [
+      { "menuItemId": "m1", "quantity": 42 },
+      { "menuItemId": "m3", "quantity": 52 },
+      { "menuItemId": "m6", "quantity": 45 }
+    ],
+    "totalRevenue": 2754,
+    "totalAmount": 2754,
+    "itemsSold": 139,
+    "weather": "rainy",
+    "rating": 4.3
+  },
+  {
+    "id": "sale8",
+    "scheduleId": "hist8",
+    "vehicleId": "v2",
+    "locationId": "l3",
+    "date": "2026-05-28",
+    "items": [
+      { "menuItemId": "m4", "quantity": 48 },
+      { "menuItemId": "m5", "quantity": 62 },
+      { "menuItemId": "m8", "quantity": 35 }
+    ],
+    "totalRevenue": 2989,
+    "totalAmount": 2989,
+    "itemsSold": 145,
+    "weather": "cloudy",
+    "rating": 4.5
+  },
+  {
+    "id": "sale9",
+    "scheduleId": "hist9",
+    "vehicleId": "v1",
+    "locationId": "l1",
+    "date": "2026-06-11",
+    "items": [
+      { "menuItemId": "m1", "quantity": 50 },
+      { "menuItemId": "m2", "quantity": 60 },
+      { "menuItemId": "m4", "quantity": 45 }
+    ],
+    "totalRevenue": 3460,
+    "totalAmount": 3460,
+    "itemsSold": 155,
+    "weather": "sunny",
+    "rating": 4.7
+  },
+  {
+    "id": "sale10",
+    "scheduleId": "hist10",
+    "vehicleId": "v2",
+    "locationId": "l5",
+    "date": "2026-06-12",
+    "items": [
+      { "menuItemId": "m4", "quantity": 58 },
+      { "menuItemId": "m5", "quantity": 68 },
+      { "menuItemId": "m8", "quantity": 42 }
+    ],
+    "totalRevenue": 3454,
+    "totalAmount": 3454,
+    "itemsSold": 168,
+    "weather": "sunny",
+    "rating": 4.8
+  },
+  {
+    "id": "sale11",
+    "scheduleId": "hist11",
+    "vehicleId": "v1",
+    "locationId": "l2",
+    "date": "2026-06-13",
+    "items": [
+      { "menuItemId": "m1", "quantity": 44 },
+      { "menuItemId": "m3", "quantity": 48 },
+      { "menuItemId": "m6", "quantity": 42 }
+    ],
+    "totalRevenue": 2706,
+    "totalAmount": 2706,
+    "itemsSold": 134,
+    "weather": "rainy",
+    "rating": 4.4
+  },
+  {
+    "id": "sale12",
+    "scheduleId": "hist12",
+    "vehicleId": "v2",
+    "locationId": "l3",
+    "date": "2026-06-14",
+    "items": [
+      { "menuItemId": "m4", "quantity": 50 },
+      { "menuItemId": "m5", "quantity": 60 },
+      { "menuItemId": "m8", "quantity": 38 }
+    ],
+    "totalRevenue": 3050,
+    "totalAmount": 3050,
+    "itemsSold": 148,
+    "weather": "cloudy",
+    "rating": 4.6
+  }
+]

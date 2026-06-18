@@ -1,0 +1,17 @@
+[
+  { "id": "inv1", "name": "鸡肉", "category": "肉类", "unit": "kg", "currentStock": 25, "minStock": 20, "pricePerUnit": 25, "supplier": "正大食品" },
+  { "id": "inv2", "name": "面粉", "category": "主食", "unit": "袋", "currentStock": 8, "minStock": 5, "pricePerUnit": 45, "supplier": "五得利" },
+  { "id": "inv3", "name": "鸡蛋", "category": "主食", "unit": "箱", "currentStock": 3, "minStock": 4, "pricePerUnit": 120, "supplier": "德青源" },
+  { "id": "inv4", "name": "食用油", "category": "调料", "unit": "桶", "currentStock": 2, "minStock": 3, "pricePerUnit": 85, "supplier": "金龙鱼" },
+  { "id": "inv5", "name": "米饭", "category": "主食", "unit": "kg", "currentStock": 15, "minStock": 10, "pricePerUnit": 8, "supplier": "五常大米" },
+  { "id": "inv6", "name": "辣椒粉", "category": "调料", "unit": "袋", "currentStock": 10, "minStock": 5, "pricePerUnit": 35, "supplier": "老干妈" },
+  { "id": "inv7", "name": "橙子", "category": "水果", "unit": "箱", "currentStock": 4, "minStock": 3, "pricePerUnit": 90, "supplier": "赣南脐橙" },
+  { "id": "inv8", "name": "奶茶粉", "category": "饮品", "unit": "袋", "currentStock": 2, "minStock": 4, "pricePerUnit": 150, "supplier": "立顿" },
+  { "id": "inv9", "name": "珍珠", "category": "饮品", "unit": "袋", "currentStock": 3, "minStock": 3, "pricePerUnit": 40, "supplier": "喜茶专供" },
+  { "id": "inv10", "name": "一次性餐盒", "category": "包装", "unit": "箱", "currentStock": 5, "minStock": 4, "pricePerUnit": 65, "supplier": "美团包装" },
+  { "id": "inv11", "name": "塑料袋", "category": "包装", "unit": "捆", "currentStock": 8, "minStock": 5, "pricePerUnit": 25, "supplier": "淘宝" },
+  { "id": "inv12", "name": "吸管", "category": "包装", "unit": "箱", "currentStock": 6, "minStock": 3, "pricePerUnit": 35, "supplier": "淘宝" },
+  { "id": "inv13", "name": "竹签", "category": "其他", "unit": "包", "currentStock": 2, "minStock": 5, "pricePerUnit": 18, "supplier": "淘宝" },
+  { "id": "inv14", "name": "清洁布", "category": "其他", "unit": "包", "currentStock": 4, "minStock": 3, "pricePerUnit": 28, "supplier": "京东" },
+  { "id": "inv15", "name": "一次性手套", "category": "包装", "unit": "盒", "currentStock": 1, "minStock": 4, "pricePerUnit": 45, "supplier": "京东" }
+]

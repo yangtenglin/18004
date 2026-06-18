@@ -1,0 +1,44 @@
+[
+  {
+    "id": "v1",
+    "plateNumber": "京A·88888",
+    "name": "香辣霸王餐车",
+    "type": "truck",
+    "equipment": ["油炸锅", "烧烤架", "冷藏柜", "POS机"],
+    "licenseExpiry": "2026-12-31",
+    "status": "active",
+    "operator": "张师傅",
+    "phone": "13800138001",
+    "color": "#F97316",
+    "createdAt": "2026-01-15T10:00:00Z",
+    "updatedAt": "2026-06-01T08:30:00Z"
+  },
+  {
+    "id": "v2",
+    "plateNumber": "京B·66666",
+    "name": "清凉一夏饮品车",
+    "type": "trailer",
+    "equipment": ["制冰机", "冷饮机", "封口机", "冷藏柜"],
+    "licenseExpiry": "2026-10-15",
+    "status": "active",
+    "operator": "李姐",
+    "phone": "13800138002",
+    "color": "#06B6D4",
+    "createdAt": "2026-02-20T14:00:00Z",
+    "updatedAt": "2026-05-20T10:15:00Z"
+  },
+  {
+    "id": "v3",
+    "plateNumber": "京C·12345",
+    "name": "暖心早餐车",
+    "type": "cart",
+    "equipment": ["蒸炉", "保温台", "豆浆机"],
+    "licenseExpiry": "2027-03-20",
+    "status": "maintenance",
+    "operator": "王叔",
+    "phone": "13800138003",
+    "color": "#22C55E",
+    "createdAt": "2026-01-10T09:00:00Z",
+    "updatedAt": "2026-06-10T16:45:00Z"
+  }
+]
