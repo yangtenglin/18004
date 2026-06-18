@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 
 const navItems = [
-  { path: '/', label: '总览仪表盘', icon: LayoutDashboard },
+  { path: '/dashboard', label: '总览仪表盘', icon: LayoutDashboard },
   { path: '/vehicles', label: '车辆档案', icon: Truck },
   { path: '/locations', label: '停靠点管理', icon: MapPin },
   { path: '/schedule', label: '排班调度', icon: CalendarClock },
